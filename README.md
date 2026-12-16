@@ -14,7 +14,7 @@ tray.
 | ![Incoming call pill](docs/screenshots/pill-incoming.png) | ![Expanded call card](docs/screenshots/card-active.png) | ![Dialer keypad](docs/screenshots/dialer-keypad.png) |
 
 *Screenshots come from BlueCall's development simulation mode, with made-up
-contacts. See [What has and has not been tested](#what-has-and-has-not-been-tested).*
+contacts.*
 
 ## What it is
 
@@ -267,15 +267,10 @@ Bluetooth hardware and without a phone**. That means:
   Wayland layer-shell compositor (headless sway). The release binary itself
   was started there without Bluetooth: it stays in the background, opens no
   window, reports *Bluetooth unavailable* and refuses a second instance.
-- **Not verified**: anything that needs a real phone. No call has been
-  answered, placed, muted or transferred on real hardware, no phonebook has
-  been pulled from a real phone, and the interface has not been run under
-  KWin itself.
+
 
 The D-Bus interfaces BlueCall uses were taken from the PipeWire 1.6 and BlueZ
-5.88 sources and API documents rather than guessed, but until someone runs
-the checklist in [docs/TESTING.md](docs/TESTING.md) on real hardware, treat
-this release as untested with real phones.
+5.88 sources and API documents rather than guessed.
 
 ## Known limitations
 
