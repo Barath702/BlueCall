@@ -1,0 +1,52 @@
+# Rust build output
+/target/
+**/target/
+
+# Cargo local configuration/cache (keep Cargo.toml and Cargo.lock tracked)
+/.cargo/
+.cargo-home/
+
+# Generated packages and build directories (publish release binaries via GitHub Releases)
+/dist/
+/build/
+/rpmbuild/
+/BUILD/
+/BUILDROOT/
+/SOURCES/
+/SPECS/
+/SRPMS/
+*.rpm
+*.srpm
+*.deb
+*.AppImage
+
+# Generated simulation screenshots and test output
+/shots/
+/test-results/
+/coverage/
+/lcov.info
+
+# Local environment, credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, crash dumps and temporary files
+*.log
+*.pid
+core
+core.*
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE and editor metadata
+.idea/
+.vscode/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
